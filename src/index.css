@@ -29,8 +29,12 @@
   font-family: 'Padauk', sans-serif;
 }
 
+.font-noto-serif {
+  font-family: 'Noto Serif Display', 'Padauk', serif;
+}
+
 .font-z003 {
-  font-family: 'Z003', 'URW Chancery L', 'Apple Chancery', 'Great Vibes', cursive;
+  font-family: 'Noto Serif Display', 'Z003', 'URW Chancery L', 'Apple Chancery', 'Great Vibes', cursive;
   font-style: italic;
 }
 
