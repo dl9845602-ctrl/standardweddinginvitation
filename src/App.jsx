@@ -244,13 +244,13 @@ export default function App() {
               To The Wedding Of
             </div>
             <GoldDivider />
-            <div className="font-z003 text-4xl sm:text-6xl text-[#8e680e] leading-tight my-2 font-semibold">
+            <div className="font-noto-serif text-3xl sm:text-5xl text-[#8e680e] leading-tight my-2 font-semibold tracking-[1px]">
               MIN HTET AUNG
             </div>
             <div className="font-cormorant italic text-2xl sm:text-3xl text-[#c59b27] font-semibold my-1">
               &amp;
             </div>
-            <div className="font-z003 text-4xl sm:text-6xl text-[#8e680e] leading-tight my-2 font-semibold">
+            <div className="font-noto-serif text-3xl sm:text-5xl text-[#8e680e] leading-tight my-2 font-semibold tracking-[1px]">
               HNIN YADANAR HLAING
             </div>
             <GoldDivider />
@@ -339,29 +339,28 @@ export default function App() {
                   <br />
                   ကျွန်းညိုမြို့နယ်၊
                   <br />
-                  ညောင်တုန်းမြို့တောင်ပိုင်း(၁)ရပ်ကွက်၊
+                  ညောင်တုန်းမြို့တောင်ပိုင်း (၁) ရပ်ကွက်၊
                   <br />
-                  ပုပ္ပါးလမ်းနေ ဦးချစ်လူ+ (ဒေါ်လှစိန်)တို့၏မြေး၊
-                  <br />
-                  <span className="block h-2.5" />
-                  ရွှေစိန်ကုန်းရွာနေ ဦးလှတင်+ဒေါ်ခင်ဦး တို့၏တူ
+                  ပုပ္ပါးလမ်းနေ ဦးချစ်လူ + (ဒေါ်လှစိန်) တို့၏မြေး၊
                   <br />
                   <span className="block h-2.5" />
-                  ကိုကျော်မျိုးနိုင်+မဖြူဖြူဝင်း၊ညောင်တုန်းမြို့၊ဗိုလ်ချုပ်လမ်းနေ
+                  ရွှေစိန်ကုန်းရွာနေ ဦးလှတင် + ဒေါ်ခင်ဦး တို့၏တူ၊
                   <br />
-                  ကိုသန့်ဇင်၊မနီလာဝင်းတို့၏ညီ/မောင်၊
+                  <span className="block h-2.5" />
+                  ကိုကျော်မျိုးနိုင် + မဖြူဖြူဝင်း၊
                   <br />
-                  ညောင်တုန်းမြို့၊ဗိုလ်ချုပ်လမ်းနေ
+                  ညောင်တုန်းမြို့၊ ဗိုလ်ချုပ်လမ်းနေ
+                  <br />
+                  ကိုသန့်ဇင်၊ မနီလာဝင်း တို့၏ညီ/မောင်၊
+                  <br />
+                  ညောင်တုန်းမြို့၊ ဗိုလ်ချုပ်လမ်းနေ
                   <br />
                   <span className="block h-2.5" />
                   <div className="font-bold text-base sm:text-lg text-[#241d17] mt-2">
-                    ဦးညွန့်လှ+ဒေါ်တင်ရီ တို့၏သားငယ်
+                    ဦးညွန့်လှ + ဒေါ်တင်ရီ တို့၏သားငယ်
                   </div>
-                  <div className="font-padauk text-xl sm:text-2xl font-bold text-[#8e680e] mt-1.5">
+                  <div className="font-noto-serif text-2xl sm:text-3xl font-bold text-[#8e680e] mt-2 mb-3">
                     မင်းထက်အောင်
-                  </div>
-                  <div className="font-z003 text-2xl sm:text-3xl font-semibold text-[#8e680e] tracking-[1.5px] mt-0.5 mb-3">
-                    MIN HTET AUNG
                   </div>
                 </div>
 
@@ -373,25 +372,26 @@ export default function App() {
                   <div className="font-bold text-[#8e680e] mb-2">သတို့သမီးအမည်</div>
                   ရန်ကုန်တိုင်းဒေသကြီး၊
                   <br />
-                  မြောက်ဥက္ကလာပမြို့နယ်၊ရွှေပေါက်ကံမြို့သစ်နေ
+                  မြောက်ဥက္ကလာပမြို့နယ်၊
                   <br />
-                  ဦးမင်းထင်+ဒေါ်လွန်းငယ်တို့၏မြေး၊
+                  ရွှေပေါက်ကံမြို့သစ်နေ
+                  <br />
+                  ဦးမင်းထင် + ဒေါ်လွန်းငယ် တို့၏မြေး၊
                   <br />
                   <span className="block h-2.5" />
-                  ဒေါ်သန်းသန်းဌေး၊ဒေါ် ခင်အေး၊ဒေါ်လှလှသန်းတို့၏တူမ၊
+                  ဒေါ်သန်းသန်းဌေး၊ ဒေါ်ခင်အေး၊ ဒေါ်လှလှသန်း တို့၏တူမ၊
                   <br />
                   <span className="block h-2.5" />
-                  ကိုစန်းခိုင်ထွေး+မမာဌေး၊ကိုနေလင်းထွဋ်+မသက်မာမွန်တို့၏ညီမ၊
+                  ကိုစန်းခိုင်ထွေး + မမာဌေး၊
+                  <br />
+                  ကိုနေလင်းထွဋ် + မသက်မာမွန် တို့၏ညီမ၊
                   <br />
                   <span className="block h-2.5" />
                   <div className="font-bold text-base sm:text-lg text-[#241d17] mt-2">
-                    ဦးပေါ်လှ+ဒေါ်ကြည်ဝင်းတို့၏သမီးငယ်-
+                    ဦးပေါ်လှ + ဒေါ်ကြည်ဝင်း တို့၏သမီးငယ်
                   </div>
-                  <div className="font-padauk text-xl sm:text-2xl font-bold text-[#8e680e] mt-1.5">
+                  <div className="font-noto-serif text-2xl sm:text-3xl font-bold text-[#8e680e] mt-2 mb-3">
                     နှင်းရတနာလှိုင်
-                  </div>
-                  <div className="font-z003 text-2xl sm:text-3xl font-semibold text-[#8e680e] tracking-[1.5px] mt-0.5 mb-3">
-                    HNIN YADANAR HLAING
                   </div>
                 </div>
 
