@@ -561,7 +561,11 @@ export default function App() {
               </h2>
               <GoldDivider />
 
-              <div className="w-full max-w-[820px] mx-auto mt-6 rounded-2xl overflow-hidden border-[1.5px] border-[#c59b27]/50 shadow-[0_10px_26px_rgba(0,0,0,0.08)] bg-white">
+              <p className="font-padauk text-sm sm:text-base font-bold text-[#7c5809] mt-3 mb-4">
+                ခန်းမနေရာကိုမြေပုံလေးထောက်ကြည့်ပေးပါနော်
+              </p>
+
+              <div className="w-full max-w-[820px] mx-auto mt-2 rounded-2xl overflow-hidden border-[1.5px] border-[#c59b27]/50 shadow-[0_10px_26px_rgba(0,0,0,0.08)] bg-white">
                 <iframe
                   title="Mya Kay Kay Pakokku Map"
                   src="https://maps.google.com/maps?q=Pakokku&t=&z=14&ie=UTF8&iwloc=&output=embed"
