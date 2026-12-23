@@ -119,16 +119,3 @@
 .animate-scroll-hint {
   animation: scrollHintFloat 2.2s ease-in-out infinite;
 }
-
-@keyframes vinylSpin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animate-vinyl-spin {
-  animation: vinylSpin 4.5s linear infinite;
-}
