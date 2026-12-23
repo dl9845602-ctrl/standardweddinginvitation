@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Calendar, Clock, MapPin, ExternalLink, X, Volume2, VolumeX, Music } from 'lucide-react';
+import { Calendar, Clock, MapPin, ExternalLink, X, Volume2, VolumeX, Music, ChevronDown } from 'lucide-react';
 
 import photo1 from '../photo1.jpg';
 import photo2 from '../photo2.jpg';
@@ -317,6 +317,22 @@ export default function App() {
                     </div>
                   )
                 )}
+              </div>
+            </div>
+
+            {/* Premium Scroll Hint under Calendar */}
+            <div className="mt-8 flex flex-col items-center gap-2.5 animate-scroll-hint select-none">
+              <div className="flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/85 border border-[#c59b27]/50 shadow-[0_6px_18px_rgba(156,118,21,0.12)] backdrop-blur-[2px]">
+                <span className="w-1.5 h-1.5 rotate-45 bg-[#c59b27]" />
+                <span className="font-padauk text-xs sm:text-sm font-bold tracking-[0.6px] text-[#7c5809]">
+                  အောက်ကိုဆွဲပြီးဖတ်ပေးပါနော်
+                </span>
+                <span className="w-1.5 h-1.5 rotate-45 bg-[#c59b27]" />
+              </div>
+
+              <div className="flex flex-col items-center -space-y-2 text-[#8e680e]/85">
+                <ChevronDown className="w-4 h-4" strokeWidth={1.8} />
+                <ChevronDown className="w-4 h-4 opacity-55" strokeWidth={1.8} />
               </div>
             </div>
           </section>
