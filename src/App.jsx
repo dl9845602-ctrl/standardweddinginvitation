@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Calendar, Clock, MapPin, ExternalLink, X, Volume2, VolumeX, Music, ChevronDown } from 'lucide-react';
+import { Calendar, Clock, MapPin, ExternalLink, X, Volume2, VolumeX, Music, ChevronDown, QrCode, ChevronUp } from 'lucide-react';
 
 import photo1 from '../photo1.jpg';
 import photo2 from '../photo2.jpg';
@@ -43,6 +43,7 @@ export default function App() {
   const [introStage, setIntroStage] = useState(0);
   const [selectedPhoto, setSelectedPhoto] = useState(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  const [showKpayQr, setShowKpayQr] = useState(false);
   const audioRef = useRef(null);
 
   const [timeLeft, setTimeLeft] = useState({
@@ -637,20 +638,47 @@ export default function App() {
                 </div>
                 <GoldDivider />
 
-                <div
-                  onClick={() => setSelectedPhoto(PHOTOS.kpayQr)}
-                  className="w-[210px] sm:w-[235px] mx-auto my-4 p-2.5 bg-[#fffdf9] border border-[#c59b27]/45 rounded-xl shadow-sm cursor-pointer hover:scale-[1.02] transition-transform"
-                >
-                  <img
-                    src={PHOTOS.kpayQr}
-                    alt="KBZPay QR Code"
-                    className="w-full h-auto object-contain rounded-lg block"
-                  />
-                </div>
+                <p className="font-padauk text-sm sm:text-[15.5px] leading-[1.95] text-[#4b3f33] mt-3 mb-6">
+                  မင်္ဂလာပွဲသို့ ကြွရောက်ချီးမြှင့်ခြင်းအား အထူးကျေးဇူးတင်ရှိပါသည်။ အကြောင်းအမျိုးမျိုးကြောင့် မတက်ရောက်နိုင်သူများနှင့် အဝေးမှ ဆုတောင်းမေတ္တာ ပို့သလိုသူများအတွက်
+                </p>
 
-                <div className="mt-3 font-cinzel text-base sm:text-lg font-bold text-[#2e261f]">
-                  {KPAY_DISPLAY_NAME}
-                </div>
+                <button
+                  type="button"
+                  onClick={() => setShowKpayQr((prev) => !prev)}
+                  style={{
+                    background: 'linear-gradient(135deg, #fffdf9 0%, #f7e7c0 100%)',
+                  }}
+                  className="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full border border-[#c59b27]/80 text-[#7c5809] shadow-[0_6px_18px_rgba(156,118,21,0.16)] hover:shadow-[0_10px_24px_rgba(156,118,21,0.24)] hover:scale-[1.02] active:scale-[0.99] transition-all duration-300 cursor-pointer"
+                >
+                  <QrCode className="w-4 h-4 text-[#8e680e]" />
+                  <span className="font-padauk text-sm sm:text-base font-bold">
+                    {showKpayQr ? 'KPay QR ပိတ်ရန်နှိပ်ပါ' : 'KPay QR ယူရန်နှိပ်ပါ'}
+                  </span>
+                  {showKpayQr ? (
+                    <ChevronUp className="w-4 h-4 text-[#8e680e]" />
+                  ) : (
+                    <ChevronDown className="w-4 h-4 text-[#8e680e]" />
+                  )}
+                </button>
+
+                {showKpayQr && (
+                  <div className="mt-6 animate-page-in">
+                    <div
+                      onClick={() => setSelectedPhoto(PHOTOS.kpayQr)}
+                      className="w-[210px] sm:w-[235px] mx-auto my-2 p-2.5 bg-[#fffdf9] border border-[#c59b27]/45 rounded-xl shadow-sm cursor-pointer hover:scale-[1.02] transition-transform"
+                    >
+                      <img
+                        src={PHOTOS.kpayQr}
+                        alt="KBZPay QR Code"
+                        className="w-full h-auto object-contain rounded-lg block"
+                      />
+                    </div>
+
+                    <div className="mt-3 font-cinzel text-base sm:text-lg font-bold text-[#2e261f]">
+                      {KPAY_DISPLAY_NAME}
+                    </div>
+                  </div>
+                )}
               </div>
             </div>
           </section>
